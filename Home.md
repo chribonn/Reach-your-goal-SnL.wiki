@@ -20,4 +20,6 @@ After everyone completes their turn, the _**games master**_ will save the game u
 
 Email [chribonn@gmail.com](mailto:chribonn@gmail.com) with comments, suggestions and feature requests.
 
+Screen shots of **Reach your goal SnL** are available here.
+
 Reach your goal SnL is based on forked code: https://github.com/ccqi/Snakes-and-Ladders.
